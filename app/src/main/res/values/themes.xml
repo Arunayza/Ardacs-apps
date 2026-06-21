@@ -1,0 +1,40 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.Ardacs" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Palette (ambil dari colors.xml / colors.xml night) -->
+        <item name="colorPrimary">@color/md_primary</item>
+        <item name="colorOnPrimary">@color/md_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/md_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_onPrimaryContainer</item>
+
+        <item name="colorSecondary">@color/md_secondary</item>
+        <item name="colorOnSecondary">@color/md_onSecondary</item>
+
+        <item name="colorSurface">@color/md_surface</item>
+        <item name="colorOnSurface">@color/md_onSurface</item>
+        <item name="android:colorBackground">@color/md_background</item>
+        <item name="colorOutline">@color/md_outline</item>
+
+        <item name="android:statusBarColor">@color/md_primary</item>
+        <item name="android:navigationBarColor">@color/md_surface</item>
+
+        <item name="shapeAppearanceSmallComponent">@style/RoundedShape</item>
+        <item name="shapeAppearanceMediumComponent">@style/RoundedShape</item>
+        <item name="shapeAppearanceLargeComponent">@style/RoundedShape</item>
+    </style>
+
+    <!-- Toolbar style -->
+    <style name="TopBar" parent="Widget.Material3.Toolbar">
+        <item name="backgroundTint">@color/toolbar_bg</item>
+        <item name="titleTextColor">@color/toolbar_fg</item>
+        <item name="subtitleTextColor">@color/toolbar_fg</item>
+        <item name="navigationIconTint">@color/toolbar_fg</item>
+        <item name="android:elevation">4dp</item>
+    </style>
+
+
+    <style name="RoundedShape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+</resources>

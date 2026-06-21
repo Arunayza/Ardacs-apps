@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- aktif -->
+    <item android:state_checked="true" android:color="@color/md_onSurface"/>  <!-- putih -->
+    <!-- non-aktif -->
+    <item android:color="#80FFFFFF"/>                                         <!-- putih 50% -->
+</selector>

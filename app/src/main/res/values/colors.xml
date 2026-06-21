@@ -1,0 +1,28 @@
+<resources>
+    <!-- Light -->
+    <color name="md_surface">#FFFFFF</color>
+    <color name="md_onSurface">#000000</color>
+    <color name="md_background">#F5F5F5</color>
+
+    <color name="md_primary">#6750A4</color>
+    <color name="md_onPrimary">#FFFFFF</color>
+    <color name="md_primaryContainer">#EADDFF</color>
+    <color name="md_onPrimaryContainer">#21005D</color>
+
+    <color name="md_secondary">#03DAC6</color>
+    <color name="md_onSecondary">#000000</color>
+
+    <color name="md_outline">#666666</color>
+
+    <!-- Chip Online (light) -->
+    <color name="online_green">#1DB954</color>
+    <color name="online_chip_bg">#1A1DB954</color> <!-- 10% -->
+    <color name="online_chip_text">@color/md_onSurface</color>
+    <!-- [PERBAIKAN] Warna Chip Offline -->
+    <color name="offline_chip_bg">#FFCDD2</color>
+    <color name="offline_chip_text">#D32F2F</color>
+
+    <color name="toolbar_bg">@color/md_surface</color>
+    <color name="toolbar_fg">@color/md_onSurface</color>
+
+</resources>
